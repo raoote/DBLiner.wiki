@@ -6,4 +6,5 @@ Recommendations:
 4. Worker 9 is reserved for the task queue.
 
 Example
-select dbliner.run_scheduller(1);
+
+`select dbliner.run_scheduller(1);`
